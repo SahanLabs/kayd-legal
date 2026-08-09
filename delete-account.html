@@ -1,0 +1,289 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Kayd — Delete Your Account</title>
+    <meta
+      name="description"
+      content="Request deletion of your Kayd account and all of its data."
+    />
+    <style>
+      :root {
+        --brand: #208aef;
+        --brand-dark: #1769c0;
+        --danger: #dc2626;
+        --ink: #111827;
+        --muted: #4b5563;
+        --line: #e5e7eb;
+        --bg: #ffffff;
+        --card: #f9fafb;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--ink);
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+          "Helvetica Neue", Arial, sans-serif;
+        font-size: 17px;
+        line-height: 1.65;
+      }
+      header {
+        background: var(--brand);
+        color: #fff;
+        padding: 20px 20px 24px;
+      }
+      .bar {
+        max-width: 720px;
+        margin: 0 auto;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 16px;
+        flex-wrap: wrap;
+      }
+      .brand {
+        font-size: 26px;
+        font-weight: 700;
+        letter-spacing: -0.02em;
+      }
+      .brand span {
+        display: block;
+        font-size: 13px;
+        font-weight: 400;
+        opacity: 0.9;
+        letter-spacing: 0;
+      }
+      main {
+        max-width: 720px;
+        margin: 0 auto;
+        padding: 32px 20px 64px;
+      }
+      h1 {
+        font-size: 30px;
+        line-height: 1.25;
+        margin: 0 0 8px;
+        letter-spacing: -0.02em;
+      }
+      .lede {
+        color: var(--muted);
+        margin: 0 0 28px;
+      }
+      h2 {
+        font-size: 20px;
+        margin: 34px 0 10px;
+      }
+      ul {
+        padding-left: 22px;
+      }
+      li {
+        margin: 6px 0;
+      }
+      ol.steps {
+        padding-left: 22px;
+      }
+      ol.steps li {
+        margin: 10px 0;
+      }
+      .actions {
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+        margin: 24px 0 8px;
+      }
+      .btn {
+        display: block;
+        text-align: center;
+        text-decoration: none;
+        font-weight: 600;
+        font-size: 17px;
+        padding: 15px 20px;
+        border-radius: 12px;
+        border: 2px solid transparent;
+      }
+      .btn-primary {
+        background: var(--brand);
+        color: #fff;
+      }
+      .btn-secondary {
+        background: transparent;
+        color: var(--brand-dark);
+        border-color: var(--brand);
+      }
+      .card {
+        background: var(--card);
+        border: 1px solid var(--line);
+        border-radius: 12px;
+        padding: 18px 20px;
+        margin: 20px 0;
+      }
+      .card h3 {
+        margin: 0 0 8px;
+        font-size: 16px;
+      }
+      .card ul {
+        margin: 0;
+      }
+      .warn {
+        border-left: 4px solid var(--danger);
+      }
+      .warn h3 {
+        color: var(--danger);
+      }
+      a {
+        color: var(--brand-dark);
+      }
+      footer {
+        border-top: 1px solid var(--line);
+        color: var(--muted);
+        font-size: 14px;
+        padding: 24px 20px 48px;
+      }
+      footer div {
+        max-width: 720px;
+        margin: 0 auto;
+      }
+      /* .btn sets display:block, which would otherwise beat the UA rule for the
+         hidden form button. */
+      [hidden] {
+        display: none !important;
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --ink: #f3f4f6;
+          --muted: #9ca3af;
+          --line: #374151;
+          --bg: #0f172a;
+          --card: #1e293b;
+          --danger: #f87171;
+        }
+        a,
+        .btn-secondary {
+          color: #7dd3fc;
+        }
+        .btn-secondary {
+          border-color: #7dd3fc;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <div class="bar">
+        <div class="brand">
+          Kayd
+          <span>Debt management</span>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section>
+        <h1>Delete your Kayd account</h1>
+        <p class="lede">
+          Use this page to request permanent deletion of your Kayd account and
+          all of its data.
+        </p>
+
+        <h2>How to request deletion</h2>
+        <ol class="steps">
+          <li>
+            Fill in the form below (or message us on WhatsApp) with your
+            <strong>username</strong> and the
+            <strong>phone number registered to your account</strong>.
+          </li>
+          <li>
+            We call that number — <strong>only the registered number</strong> — to
+            confirm that you are the account owner.
+          </li>
+          <li>
+            Once you are verified, your account is deleted and we confirm it back
+            to you.
+          </li>
+        </ol>
+
+        <div class="actions">
+          <a class="btn btn-primary form-link" href="#" hidden>Open the request form</a>
+          <a class="btn btn-secondary" id="wa" href="#">Request via WhatsApp</a>
+          <a class="btn btn-secondary" href="tel:+252616113139">
+            Call +252 61 611 3139
+          </a>
+          <a class="btn btn-secondary" href="mailto:admin@sahanlabs.com">
+            Email admin@sahanlabs.com
+          </a>
+        </div>
+        <p class="lede">
+          You can also request deletion inside the app:
+          <strong>Profile → Delete my account</strong>.
+        </p>
+
+        <div class="card warn">
+          <h3>What gets deleted (permanently)</h3>
+          <ul>
+            <li>Your account and sign-in credentials.</li>
+            <li>Your personal details: name, phone number, city, business info.</li>
+            <li>All your customers and their debt and payment transactions.</li>
+            <li>All savings ("Amaano") you held for customers.</li>
+            <li>All suppliers and their transactions.</li>
+            <li>Your notifications, push tokens, and support requests.</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h3>Timing</h3>
+          <ul>
+            <li>Requests are completed <strong>within 30 days</strong>.</li>
+            <li>
+              Residual copies may remain in encrypted backups for a short
+              retention window, after which they expire automatically.
+            </li>
+            <li>
+              Deleted data <strong>cannot be recovered</strong>. If you only want a
+              fresh start, consider archiving your customers instead of deleting
+              the account.
+            </li>
+          </ul>
+        </div>
+
+        <p>
+          What we store and why is set out in full in our
+          <a href="privacy.html">Privacy Policy</a>.
+        </p>
+      </section>
+    </main>
+
+    <footer>
+      <div>
+        Kayd · <a href="privacy.html">Privacy</a> ·
+        <a href="delete-account.html">Delete account</a>
+      </div>
+    </footer>
+
+    <script>
+      // Paste the Google Form share link here. While it is "", the form button
+      // stays hidden and the page falls back to WhatsApp + call.
+      const FORM_URL = "";
+
+      const SUPPORT_PHONE = "252616113139";
+      const WA_TEXT =
+        "Hello Kayd. I would like to request deletion of my account.\n" +
+        "Username: \n" +
+        "Registered phone number: ";
+
+      const wa = document.getElementById("wa");
+      wa.href = "https://wa.me/" + SUPPORT_PHONE + "?text=" + encodeURIComponent(WA_TEXT);
+      // Without a form there is no primary button, so WhatsApp becomes it.
+      if (!FORM_URL) wa.className = "btn btn-primary";
+
+      if (FORM_URL) {
+        document.querySelectorAll(".form-link").forEach((a) => {
+          a.href = FORM_URL;
+          a.hidden = false;
+        });
+      }
+    </script>
+  </body>
+</html>
